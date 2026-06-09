@@ -1,391 +1,143 @@
-# 🛡️ BAXBT — Bank Axborot Xavfsizligi Boshqaruv Tizimi
-> **Diplom loyihasi** | Holiqov N. | 2025
+# 🔐 BAXBT — Bank Axborot Xavfsizligi Boshqaruv Tizimi
+
+> Interaktiv veb-platforma: bank kiberxavfsizligini boshqarish, risk tahlili va monitoring uchun
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat&logo=chartdotjs&logoColor=white)
+
 ---
-## 📋 Loyiha Haqida
-**BAXBT** — O'zbekiston tijorat banklari uchun ishlab chiqilgan interaktiv axborot xavfsizligi boshqaruv platformasi. Platforma real bank muhitidagi xavfsizlik hodisalarini monitoring qilish, riskларni baholash va ISO 27001 muvofiqligini nazorat qilish uchun mo'ljallangan.
-Platforma **HTML5**, **CSS3** va **JavaScript (Chart.js 4.4.0)** texnologiyalari asosida ishlab chiqilgan bo'lib, qo'shimcha dastur o'rnatmasdan to'g'ridan-to'g'ri brauzerda ochiladi.
+
+## 📌 Loyiha Haqida
+
+**BAXBT** — bank axborot xavfsizligini boshqarish uchun mo'ljallangan interaktiv veb-platforma. Platforma HTML5, CSS3 va JavaScript (Chart.js 4.4.0) texnologiyalari asosida ishlab chiqilgan bo'lib, brauzerda to'g'ridan-to'g'ri ochiladi — qo'shimcha dastur o'rnatish talab qilinmaydi.
+
+Real iqtisodiy ma'lumotlar (ALE, NPV, ROI hisob-kitoblari) va ISO 27001:2022, PCI DSS v4.0, NIST CSF 2.0 standartlari asosida qurilgan.
+
 ---
-## 🖥️ Platforma Modullari
-|
- № 
-|
- Modul 
-|
- Tavsif 
-|
-|
+
+## 🚀 Asosiy Imkoniyatlar
+
+### 📊 Bosh Panel (Dashboard)
+- **4 ta KPI karta**: Kritik Risklar, O'rta Risklar, Yopilgan Hodisalar, MTTD (4.2 soat)
+- **Kiberhujumlar Dinamikasi** ustun grafigi (2019–2024, 148 → 1,240 ta hodisa)
+- **Risk Taqsimoti** donut grafigi (Kritik / Yuqori / O'rta / Past)
+- **Defense-in-Depth** qatlamlari paneli (WAF 94%, Zero Trust 88%, IAM/PAM 76%, EDR 91%, AES-256 98%, SIEM 72%)
+- **So'ngi hodisalar** jadvali — real vaqt xavfsizlik logi
+
+### 🔢 Risk Matritsasi
+- **ALE Grafigi**: 6 ta bank tizimi bo'yicha yillik kutilayotgan zarar (jami 5,278 mln so'm)
+- **Miqdoriy jadval**: DDoS, Phishing, Ransomware, SWIFT hujumi va boshqalar uchun `SLE × ARO = ALE` formula asosida hisob
+- Risk ball tizimi (1–25): ehtimollik × ta'sir darajasi
+
+### 📋 SIEM Hodisalar Jurnali
+- IBM QRadar uslubida vaqt tamg'asi va log yozuvlari
+- Jiddiylik darajalari: `KRITIK` / `YUQORI` / `O'RTA` / `PAST`
+- Brute-force, phishing, anomal o'tkazmalar va boshqa hodisalar simulatsiyasi
+
+### 📡 Real-Vaqt Monitoring
+- **Tizim holati**: Core Banking, SWIFT, ATM, Mobile API, DR Backup
+- **Xavfsizlik KPI**: MTTD 4.2 h, MTTR 8.7 h, MFA Coverage 98.1%, Patch Coverage 94.7%
+- **Muvofiqlik holati**: ISO 27001 98%, PCI DSS 100%, NIST CSF 87%, GDPR 95%
+- **Tarmoq trafik grafigi**: 24 soatlik monitoring + anomaliya aniqlash
+
+### 🛡️ ISO 27001 Nazorat Choralari
+- Annex A bo'yicha joriy etilgan xavfsizlik choralari jadvali
+- MFA, kriptografiya, SIEM, zaxiralash, BCP/DR choralarining samaradorligi
+- Keyingi audit sanalari va rivojlantirish yo'nalishlari
+
+### 🧮 Risk Baholash Formasi
+- Yangi tahdidni dinamik baholash (SLE, ARO kiritilganda ALE avtomatik hisoblanadi)
+- Ehtimollik va ta'sir darajasi slayderlar
+- **AI Tavsiyasi** bloki: Risk Ball asosida avtomatik tavsiyalar (SOC/CISO xabardor etish)
+
+### 💰 NPV va ROI Hisoboti
+- 5 yillik NPV dinamikasi (733.5 mln so'm investitsiya → +10.5 mlrd so'm)
+- ROI ko'rsatkichi: **~1,334%**
+- Qaytarim muddati: **1.0 yil**
+
 ---
-|
--------
-|
---------
-|
-|
- 1 
-|
-**
-Bosh Panel
-**
-|
- Real-vaqt KPI kartalar, kiberhujumlar dinamikasi grafigi, defense-in-depth qatlamlari 
-|
-|
- 2 
-|
-**
-Risk Tahlili
-**
-|
- ALE = SLE × ARO metodologiyasi, 7 ta asosiy kibertahdid matritsasi 
-|
-|
- 3 
-|
-**
-Hodisalar (SIEM)
-**
-|
- IBM QRadar uslubida xavfsizlik jurnali, real-vaqt log monitoring 
-|
-|
- 4 
-|
-**
-Monitoring
-**
-|
- Tizim holati, xavfsizlik KPI, muvofiqlik holati, tarmoq trafik grafigi 
-|
-|
- 5 
-|
-**
-Nazorat Choralari
-**
-|
- ISO 27001:2022 Annex A bo'yicha 93 ta xavfsizlik chorasi 
-|
-|
- 6 
-|
-**
-Risk Baholash
-**
-|
- Interaktiv forma, AI tavsiyalar, ALE avtomatik hisoblash 
-|
-|
- 7 
-|
-**
-Hisobotlar
-**
-|
- 5-yillik NPV (+10.5 mlrd so'm), ROI (~1334%), qaytarim muddati (1 yil) 
-|
+
+## 🛠️ Texnologiyalar
+
+| Texnologiya | Versiya | Maqsad |
+|---|---|---|
+| HTML5 | — | Sahifa tuzilmasi |
+| CSS3 | — | Dizayn va responsive layout |
+| JavaScript | ES6+ | Interaktivlik va hisob-kitoblar |
+| Chart.js | 4.4.0 | Grafiklar va vizualizatsiya |
+
 ---
-## 📊 Asosiy Ko'rsatkichlar
-```
-Kritik Risklar      : 23 ta         (kechadan +5 ta)
-O'rta Risklar       : 78 ta
-Yopilgan Hodisalar  : 142 ta        (98.5% yechildi)
-MTTD (aniqlash)     : 4.2 soat      (48 soatdan tushirildi)
-MFA Coverage        : 98.1%
-AES-256 Shifrlash   : 98%
-ISO 27001           : 98%
-PCI DSS v4.0        : 100%
-5-yillik NPV        : +10.5 mlrd so'm
-ROI                 : ~1,334%
-Qaytarim muddati    : 1.0 yil
-```
----
-## 🚀 Ishga Tushirish
-### 1-usul: To'g'ridan-to'g'ri brauzerda ochish
-```bash
-# Fayl menejeri orqali
-/home/sigma/Documents/Diplom/website/index.html
-# Yoki terminalda
-firefox /home/sigma/Documents/Diplom/website/index.html
-```
-### 2-usul: Python local server
-```bash
-cd /home/sigma/Documents/Diplom/website
-python3 -m http.server 8080
-```
-Keyin brauzerda: `http://localhost:8080`
----
+
 ## 📁 Fayl Tuzilmasi
+
 ```
-Diplom/
-├── website/
-│   ├── index.html          # Asosiy sahifa (7 ta modul)
-│   ├── style.css           # Dark theme CSS stillari
-│   ├── app.js              # Interaktiv funksionalligi (Chart.js)
-│   └── assets/
-│       ├── image1.png      # 1-sahifa — Bosh Panel (Yuqori)
-│       ├── image2.png      # 2-sahifa — Bosh Panel (Pastki)
-│       ├── image3.png      # 3-sahifa — Risk Matritsasi (ALE grafik)
-│       ├── image4.png      # 4-sahifa — Risk Matritsasi (Jadval)
-│       ├── image5.png      # 5-sahifa — SIEM Jurnali (Yuqori)
-│       ├── image6.png      # 6-sahifa — SIEM Jurnali (Pastki)
-│       ├── image7.png      # 7-sahifa — Monitoring (Tizim holati)
-│       ├── image8.png      # 8-sahifa — Monitoring (Trafik grafik)
-│       ├── image9.png      # 9-sahifa — ISO 27001 (Yuqori)
-│       ├── image10.png     # 10-sahifa — ISO 27001 (Pastki)
-│       ├── image11.png     # 11-sahifa — Risk Baholash (Forma)
-│       ├── image12.png     # 12-sahifa — Risk Baholash (Natijalar)
-│       ├── image13.png     # 13-sahifa — NPV/ROI (Grafik)
-│       └── image14.png     # 14-sahifa — NPV/ROI (KPI kartalar)
-└── Platform BAXBT Holiqov.docx   # Asl Word hujjat
+BAXBT/
+├── index.html          # Bosh panel
+├── risk-matrix.html    # Risk matritsasi
+├── siem-log.html       # SIEM hodisalar jurnali
+├── monitoring.html     # Real-vaqt monitoring
+├── iso27001.html       # Nazorat choralari
+├── assessment.html     # Risk baholash formasi
+├── reports.html        # NPV va ROI hisoboti
+├── css/
+│   └── style.css
+└── js/
+    └── charts.js
 ```
+
 ---
-## 🔧 Texnologiyalar
-|
- Texnologiya 
-|
- Versiya 
-|
- Maqsad 
-|
-|
--------------
-|
----------
-|
---------
-|
-|
- HTML5 
-|
- — 
-|
- Tuzilma va semantik belgilash 
-|
-|
- CSS3 
-|
- — 
-|
- Dark theme, animatsiyalar, responsive 
-|
-|
- JavaScript (ES6+) 
-|
- — 
-|
- Interaktivlik va mantiq 
-|
-|
- Chart.js 
-|
- 4.4.0 
-|
- Interaktiv grafiklar (bar, donut, line) 
-|
-|
- JetBrains Mono 
-|
- — 
-|
- Monospace shrift (SIEM log) 
-|
-|
- Inter 
-|
- — 
-|
- Asosiy shrift (Google Fonts) 
-|
----
-## 📐 Xavfsizlik Metodologiyalari
-### ALE Metodologiyasi (Miqdoriy Risk Baholash)
+
+## ⚡ Ishga Tushirish
+
+```bash
+# Repozitoriyani klonlash
+git clone https://github.com/<username>/BAXBT.git
+
+cd BAXBT
+
+# Brauzerda ochish (hech qanday server kerak emas)
+open index.html
+# yoki
+xdg-open index.html   # Linux
+start index.html      # Windows
 ```
-ALE = SLE × ARO
-SLE — Single Loss Expectancy (Bir hodisadagi yo'qotish, mln so'm)
-ARO — Annual Rate of Occurrence (Yillik takrorlanish chastotasi)
-ALE — Annual Loss Expectancy (Yillik kutilayotgan zarar)
-```
-### Risk Matritsasi
-```
-Risk Ball = Ehtimollik (1-5) × Ta'sir (1-5)
-20-25 → KRITIK   (Darhol choralar)
-15-19 → YUQORI   (72 soat ichida)
- 9-14 → O'RTA    (30 kun ichida)
-  1-8 → PAST     (Yillik tekshiruv)
-```
-### Defense-in-Depth (Qatlamli Himoya)
-```
-1. Perimetr Himoyasi   — WAF / Firewall        : 94%
-2. Tarmoq Xavfsizligi  — Zero Trust Network    : 88%
-3. Identifikatsiya     — IAM / PAM (CyberArk)  : 76%
-4. Endpoint            — EDR / CrowdStrike     : 91%
-5. Ma'lumotlar         — AES-256 shifrlash     : 98%
-6. Monitoring          — SOC / SIEM (QRadar)   : 72%
-```
+
+> ✅ Qo'shimcha o'rnatish yoki backend talab qilinmaydi — to'g'ridan-to'g'ri brauzerda ishlaydi.
+
 ---
-## 📜 Standartlar va Muvofiqlik
-|
- Standart 
-|
- Daraja 
-|
- Status 
-|
-|
-----------
-|
---------
-|
---------
-|
-|
- ISO 27001:2022 
-|
- 98% 
-|
- ✅ Sertifikatlangan 
-|
-|
- PCI DSS v4.0 
-|
- 100% 
-|
- ✅ To'liq muvofiq 
-|
-|
- NIST CSF 2.0 
-|
- 87% 
-|
- ⚠️ Rivojlantirilmoqda 
-|
-|
- GDPR 
-|
- 95% 
-|
- ✅ Muvofiq 
-|
-|
- Markaziy Bank talablari 
-|
- 100% 
-|
- ✅ To'liq muvofiq 
-|
+
+## 📸 Skrinshotlar
+
+| Bosh Panel | Risk Matritsasi | SIEM Jurnali |
+|---|---|---|
+| ![Dashboard](screenshots/01-dashboard-top.png) | ![Risk Matrix](screenshots/03-risk-ale.png) | ![SIEM](screenshots/05-siem-top.png) |
+
+| Monitoring | ISO 27001 | NPV/ROI |
+|---|---|---|
+| ![Monitoring](screenshots/07-monitoring.png) | ![ISO](screenshots/09-iso27001.png) | ![Reports](screenshots/13-npv-roi.png) |
+
 ---
-## 💰 Moliyaviy Tahlil
-|
- Ko'rsatkich 
-|
- Qiymat 
-|
-|
--------------
-|
---------
-|
-|
- Investitsiya hajmi 
-|
- 733.5 mln so'm 
-|
-|
- Diskont stavkasi 
-|
- 18% 
-|
-|
- 1-yil NPV 
-|
- +2,000 mln so'm 
-|
-|
- 5-yil NPV 
-|
-**
-+10,500 mln so'm
-**
-|
-|
- ROI 
-|
-**
-~1,334%
-**
-|
-|
- Qaytarim muddati 
-|
-**
-1.0 yil
-**
-|
-|
- Jami yillik zarar (ALE) 
-|
- 5,278 mln so'm 
-|
-> **Xulosa:** Axborot xavfsizligiga 733.5 mln so'm investitsiya birinchi yilning o'zida o'zini qopladi va 5 yilda 10.5 mlrd so'm sof daromad keltiradi.
+
+## 📐 Standartlar va Muvofiqlik
+
+- **ISO 27001:2022** — Axborot xavfsizligi boshqaruv tizimi
+- **PCI DSS v4.0** — To'lov karta sanoati ma'lumotlar xavfsizligi
+- **NIST CSF 2.0** — Kiberxavfsizlik asoslari
+- **GDPR** — Ma'lumotlarni himoya qilish
+- **Markaziy Bank talablari** — O'zbekiston bank sektori
+
 ---
-## 🔍 SIEM — Asosiy Hodisalar
-```
-09:23:47  [KRITIK]  BRUTE_FORCE: src=185.220.101.45 attempts=847 user=admin → BLOKLANDI
-09:23:47  [KRITIK]  WAF rule #4421 faollashtirildi → SOC xabardor qilindi
-09:21:03  [YUQORI]  Shubhali o'tkazma: 15,000,000 UZS → AML trigger
-09:15:22  [O'RTA]   SSL sertifikat 7 kunda tugaydi → auto_renewal=PENDING
-08:44:11  [PAST]    Filial menejeri kirdi: MFA=SUCCESS
-08:30:05  [YUQORI]  Phishing email karantinga olindi
-07:55:30  [PAST]    CVE-2024-1234 patch o'rnatildi: status=SUCCESS
-07:30:00  [PAST]    Backup: 248GB → integrity=VERIFIED
-```
+
+## 👤 Muallif
+
+**Baxtiyor Holiqov**
+- Diplom loyihasi — Bank Axborot Xavfsizligi Boshqaruv Tizimi
+- GitHub: [@BAXBT](https://github.com/<username>)
+
 ---
-## 👨‍💻 Muallif
-|
-|
-|
-|
----
-|
----
-|
-|
-**
-Ism Familiya
-**
-|
- Holiqov N. 
-|
-|
-**
-Rol
-**
-|
- CISO / Security Analyst 
-|
-|
-**
-Loyiha
-**
-|
- Diplom ishi — Axborot xavfsizligi 
-|
-|
-**
-Platforma
-**
-|
- BAXBT v1.0 
-|
-|
-**
-Yil
-**
-|
- 2025 
-|
----
-## 📝 Litsenziya
-Bu loyiha diplom ishi maqsadida yaratilgan. Barcha huquqlar himoyalangan.
----
-*BAXBT — Bank Axborot Xavfsizligi Boshqaruv Tizimi | © 2025 Holiqov N.*
+
+## 📄 Litsenziya
+
+Ushbu loyiha [MIT License](LICENSE) ostida tarqatiladi.
