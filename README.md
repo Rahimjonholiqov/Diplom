@@ -129,15 +129,3 @@ start index.html      # Windows
 - **Markaziy Bank talablari** — O'zbekiston bank sektori
 
 ---
-
-## 👤 Muallif
-
-**Baxtiyor Holiqov**
-- Diplom loyihasi — Bank Axborot Xavfsizligi Boshqaruv Tizimi
-- GitHub: [@BAXBT](https://github.com/<username>)
-
----
-
-## 📄 Litsenziya
-
-Ushbu loyiha [MIT License](LICENSE) ostida tarqatiladi.
